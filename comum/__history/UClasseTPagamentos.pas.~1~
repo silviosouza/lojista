@@ -1,0 +1,28 @@
+unit UClasseTPagamentos;
+
+Uses Forms;
+
+interface
+
+type
+  TPagamentos = class
+    private
+      property Form : TForm;
+
+    protected
+
+    public
+
+    published
+      property ID : string read FID;
+      property Nome : string read FNome;
+      property Crediario : String read FCrediario;
+      property VRecebido : Real read FVRecebido;
+      property VAPagar : Real read FVAPagar;
+      property VPago : Real read FVPago;
+      property VTroco : Real read FVTroco;
+  end;
+
+implementation
+
+end.

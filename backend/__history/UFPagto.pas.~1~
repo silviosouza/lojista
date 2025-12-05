@@ -1,0 +1,33 @@
+unit UFPagto;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants,
+  System.Classes, Vcl.Graphics, Vcl.Controls, Vcl.Forms, Vcl.Dialogs, UFab,
+  Data.DB, Vcl.DBCtrls, Vcl.Mask, Vcl.StdCtrls, Vcl.Grids, Vcl.DBGrids,
+  Vcl.ExtCtrls, Vcl.Buttons, Vcl.ComCtrls, UDM;
+
+type
+  TFFPgt = class(TFFab)
+    procedure sbPesqClick(Sender: TObject);
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  FFPgt: TFFPgt;
+
+implementation
+
+{$R *.dfm}
+
+procedure TFFPgt.sbPesqClick(Sender: TObject);
+begin
+//  inherited;
+  DM.FDQryFPagto.Open;
+end;
+
+end.

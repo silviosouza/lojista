@@ -1,0 +1,19 @@
+object DataModule1: TDataModule1
+  OldCreateOrder = False
+  Height = 150
+  Width = 215
+  object SpigConnection: TFDConnection
+    Params.Strings = (
+      'ConnectionDef=Spig')
+    LoginPrompt = False
+    Left = 33
+    Top = 8
+  end
+  object PessoasTable: TFDQuery
+    Connection = SpigConnection
+    SQL.Strings = (
+      'SELECT * FROM spig.pessoas')
+    Left = 33
+    Top = 56
+  end
+end

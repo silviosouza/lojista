@@ -1,0 +1,2 @@
+D:\Users\silvio\AppData\Roaming\DBeaverData\drivers\clients\mysql_8\win\mysqldump.exe --skip-lock-tables --column-statistics=0 --routines --add-drop-table --disable-keys --extended-insert -u spig_root --host=spig.mysql.uhserver.com --port=3306 spig
+2025-06-25 21:05:37.573 - Dump database into file:///D:/Users/silvio/dump-spig-202506252105.sql

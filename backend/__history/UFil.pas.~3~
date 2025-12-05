@@ -1,0 +1,35 @@
+unit UFil;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics,
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, UDM, UFab, Data.DB, ACBrBase,
+  ACBrEnterTab, Vcl.DBCtrls, Vcl.Mask, Vcl.StdCtrls, Vcl.Grids, Vcl.DBGrids,
+  Vcl.ExtCtrls, Vcl.Buttons, Vcl.ComCtrls;
+
+type
+  TFFil = class(TFFab)
+    procedure FormCreate(Sender: TObject);
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  FFil: TFFil;
+
+implementation
+
+{$R *.dfm}
+
+procedure TFFil.FormCreate(Sender: TObject);
+begin
+  DBGrid1.DataSource := DM.dsFil;
+  DBNavigator1.DataSource := DM.dsFil;
+  DBEdit1.DataSource := DM.dsFil;
+  DBEdit2.DataSource := DM.dsFil;
+end;
+
+end.

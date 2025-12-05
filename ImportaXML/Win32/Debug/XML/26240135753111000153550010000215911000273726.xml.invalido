@@ -1,0 +1,249 @@
+
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+	<NFe xmlns="http://www.portalfiscal.inf.br/nfe">
+		<infNFe Id="NFe26240135753111000153550010000215911000273726" versao="4.00">
+			<ide>
+				<cUF>26</cUF>
+				<cNF>00027372</cNF>
+				<natOp>VENDA DE MERCADORIA</natOp>
+				<mod>55</mod>
+				<serie>1</serie>
+				<nNF>21591</nNF>
+				<dhEmi>2024-01-31T19:01:31-03:00</dhEmi>
+				<dhSaiEnt>2024-01-31T19:01:31-03:00</dhSaiEnt>
+				<tpNF>1</tpNF>
+				<idDest>2</idDest>
+				<cMunFG>2611606</cMunFG>
+				<tpImp>1</tpImp>
+				<tpEmis>1</tpEmis>
+				<cDV>6</cDV>
+				<tpAmb>1</tpAmb>
+				<finNFe>1</finNFe>
+				<indFinal>0</indFinal>
+				<indPres>1</indPres>
+				<procEmi>0</procEmi>
+				<verProc>Result-Pro 2018</verProc>
+			</ide>
+			<emit>
+				<CNPJ>35753111000153</CNPJ>
+				<xNome>NORD PRODUTOS EM SAUDE LTDA</xNome>
+				<xFant>NORD PRODUTOS EM SAUDE LTDA</xFant>
+				<enderEmit>
+					<xLgr>RUA JOSE DA SILVA LUCENA, 102 SALA 7</xLgr>
+					<nro>0</nro>
+					<xBairro>IMBIRIBEIRA</xBairro>
+					<cMun>2611606</cMun>
+					<xMun>RECIFE</xMun>
+					<UF>PE</UF>
+					<CEP>51150430</CEP>
+					<cPais>1058</cPais>
+					<xPais>BRASIL</xPais>
+				</enderEmit>
+				<IE>086557238</IE>
+				<CRT>3</CRT>
+			</emit>
+			<dest>
+				<CNPJ>83929976000170</CNPJ>
+				<xNome>R C ZAGALLO MARQUES CIA LTDA</xNome>
+				<enderDest>
+					<xLgr>CJ CATALINA TRAVESSA 14</xLgr>
+					<nro>182</nro>
+					<xBairro>MANGUEIRAO</xBairro>
+					<cMun>1501402</cMun>
+					<xMun>BELEM</xMun>
+					<UF>PA</UF>
+					<CEP>66640390</CEP>
+					<cPais>1058</cPais>
+					<xPais>BRASIL</xPais>
+					<fone>9199685722</fone>
+				</enderDest>
+				<indIEDest>1</indIEDest>
+				<IE>151850682</IE>
+				<email>rifarmed@uol.com.br</email>
+			</dest>
+			<autXML>
+				<CPF>00232772380</CPF>
+			</autXML>
+			<autXML>
+				<CNPJ>10624714000124</CNPJ>
+			</autXML>
+			<det nItem="1">
+				<prod>
+					<cProd>37</cProd>
+					<cEAN>7896112151982</cEAN>
+					<xProd>DEXAMETASONA INJ 4MG/ML 2,5ML (CX/120) - TEUTO</xProd>
+					<NCM>30043999</NCM>
+					<CFOP>6102</CFOP>
+					<uCom>CX</uCom>
+					<qCom>167.0000</qCom>
+					<vUnCom>145.2000</vUnCom>
+					<vProd>24248.40</vProd>
+					<cEANTrib>7896112151982</cEANTrib>
+					<uTrib>CX</uTrib>
+					<qTrib>167.0000</qTrib>
+					<vUnTrib>145.2000</vUnTrib>
+					<indTot>1</indTot>
+					<rastro>
+						<nLote>5198687</nLote>
+						<qLote>113.000</qLote>
+						<dFab>2023-09-10</dFab>
+						<dVal>2025-08-10</dVal>
+					</rastro>
+					<rastro>
+						<nLote>5198688</nLote>
+						<qLote>54.000</qLote>
+						<dFab>2023-08-10</dFab>
+						<dVal>2025-08-10</dVal>
+					</rastro>
+				</prod>
+				<imposto>
+					<ICMS>
+						<ICMS10>
+							<orig>0</orig>
+							<CST>10</CST>
+							<modBC>3</modBC>
+							<vBC>24248.40</vBC>
+							<pICMS>12.00</pICMS>
+							<vICMS>2909.81</vICMS>
+							<modBCST>4</modBCST>
+							<pMVAST>50.19</pMVAST>
+							<pRedBCST>0.00</pRedBCST>
+							<vBCST>36418.67</vBCST>
+							<pICMSST>19.00</pICMSST>
+							<vICMSST>4009.74</vICMSST>
+						</ICMS10>
+					</ICMS>
+					<PIS>
+						<PISNT>
+							<CST>04</CST>
+						</PISNT>
+					</PIS>
+					<COFINS>
+						<COFINSNT>
+							<CST>04</CST>
+						</COFINSNT>
+					</COFINS>
+				</imposto>
+				<infAdProd>ICMS ST Conv 234/17</infAdProd>
+			</det>
+			<total>
+				<ICMSTot>
+					<vBC>24248.40</vBC>
+					<vICMS>2909.81</vICMS>
+					<vICMSDeson>0.00</vICMSDeson>
+					<vFCPUFDest>0.00</vFCPUFDest>
+					<vICMSUFDest>0.00</vICMSUFDest>
+					<vICMSUFRemet>0.00</vICMSUFRemet>
+					<vFCP>0.00</vFCP>
+					<vBCST>36418.67</vBCST>
+					<vST>4009.74</vST>
+					<vFCPST>0.00</vFCPST>
+					<vFCPSTRet>0.00</vFCPSTRet>
+					<vProd>24248.40</vProd>
+					<vFrete>0.00</vFrete>
+					<vSeg>0.00</vSeg>
+					<vDesc>0.00</vDesc>
+					<vII>0.00</vII>
+					<vIPI>0.00</vIPI>
+					<vIPIDevol>0.00</vIPIDevol>
+					<vPIS>0.00</vPIS>
+					<vCOFINS>0.00</vCOFINS>
+					<vOutro>0.00</vOutro>
+					<vNF>28258.14</vNF>
+				</ICMSTot>
+			</total>
+			<transp>
+				<modFrete>0</modFrete>
+				<transporta>
+					<CNPJ>10624714000124</CNPJ>
+					<xNome>SAFETYLOG LOGISTICA EMPRESARIAL LTDA</xNome>
+					<IE>037822209</IE>
+					<xEnder>R JOSE DA SILVA LUCENA, 102</xEnder>
+					<xMun>RECIFE</xMun>
+					<UF>PE</UF>
+				</transporta>
+				<vol>
+					<qVol>28</qVol>
+					<pesoL>139.000</pesoL>
+					<pesoB>139.000</pesoB>
+				</vol>
+			</transp>
+			<cobr>
+				<fat>
+					<nFat>000021591</nFat>
+					<vOrig>28258.14</vOrig>
+					<vDesc>0.00</vDesc>
+					<vLiq>28258.14</vLiq>
+				</fat>
+				<dup>
+					<nDup>001</nDup>
+					<dVenc>2024-03-01</dVenc>
+					<vDup>9419.38</vDup>
+				</dup>
+				<dup>
+					<nDup>002</nDup>
+					<dVenc>2024-03-31</dVenc>
+					<vDup>9419.38</vDup>
+				</dup>
+				<dup>
+					<nDup>003</nDup>
+					<dVenc>2024-04-30</dVenc>
+					<vDup>9419.38</vDup>
+				</dup>
+			</cobr>
+			<pag>
+				<detPag>
+					<indPag>1</indPag>
+					<tPag>15</tPag>
+					<vPag>28258.14</vPag>
+				</detPag>
+			</pag>
+			<infAdic>
+				<obsCont xCampo="DADOS PEDIDO">
+					<xTexto>VENDEDOR:45 PEDIDO:27372 ROTA:0</xTexto>
+				</obsCont>
+				<obsCont xCampo="NOME CLIENTE">
+					<xTexto>ABREV:738/RIFARMED</xTexto>
+				</obsCont>
+			</infAdic>
+			<infRespTec>
+				<CNPJ>10668959000153</CNPJ>
+				<xContato>RICARDO NASCIMENTO</xContato>
+				<email>ricardo.nascimento@resultsistemas.com</email>
+				<fone>7930210283</fone>
+			</infRespTec>
+		</infNFe>
+		<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+			<SignedInfo>
+				<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+				<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/>
+				<Reference URI="#NFe26240135753111000153550010000215911000273726">
+					<Transforms>
+						<Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/>
+						<Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+					</Transforms>
+					<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/>
+					<DigestValue>fZAInWAuoBl40XTnAgZfnhPQ7SQ=</DigestValue>
+				</Reference>
+			</SignedInfo>
+			<SignatureValue>MJil52jFGF3lPJMzwtv2Tj3XLrpRZVB1KK+JVm3bRj8DB+hjIcIT9/u5j/Mw4NiaB7nbNIiTX2Wo+uOzYthEEppdRPSWmiqHrQuFamiP5+N+EwCnw4uzBxfoT0SqT8jVFgjpZ6ae4/9OkkXY0qo/6dp97vIs55pdnABkdVZrPP6TsqfyLmIJyi+O+omxpqNpJbZMqnuP6cvvYbzVdab/gy27Cqj1vndAh4tX5unYy29swNDBx0csZnEZAqRvrb8TKspQdfuSFwQBKJH0Flvgdn5ZDNzM6vWOUzGYqSTPE2T2LSDeYFmfRSrnB9cdvJQeS5viGs32xzif1uH5TW59wQ==</SignatureValue>
+			<KeyInfo>
+				<X509Data>
+					<X509Certificate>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</X509Certificate>
+				</X509Data>
+			</KeyInfo>
+		</Signature>
+	</NFe>
+	<protNFe versao="4.00">
+		<infProt Id="NFe126240010003744">
+			<tpAmb>1</tpAmb>
+			<verAplic>NFEPE_P_2.11.1</verAplic>
+			<chNFe>26240135753111000153550010000215911000273726</chNFe>
+			<dhRecbto>2024-01-31T19:01:32-03:00</dhRecbto>
+			<nProt>126240010003744</nProt>
+			<digVal>fZAInWAuoBl40XTnAgZfnhPQ7SQ=</digVal>
+			<cStat>100</cStat>
+			<xMotivo>Autorizado o uso da NF-e</xMotivo>
+		</infProt>
+	</protNFe>
+</nfeProc>

@@ -1,0 +1,1 @@
+INSERT INTO pro_mov (mov_id, item, pro_id, apr_id, pro_qtd, pro_preco, pro_per_desc, pro_vlr_desc, status) VALUES (11, 1, 50, 1, 12, 15.1, 0, 0, 2)

@@ -1,0 +1,45 @@
+unit USelectPessoa;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics,
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, Data.DB, Vcl.StdCtrls, Vcl.Buttons,
+  Vcl.Grids, Vcl.DBGrids, Vcl.ExtCtrls, UDM;
+
+type
+  TFSelectPessoa = class(TForm)
+    Panel1: TPanel;
+    Label1: TLabel;
+    EdPesq: TEdit;
+    DBGrid1: TDBGrid;
+    BitBtn1: TBitBtn;
+    DataSource1: TDataSource;
+    procedure FormKeyDown(Sender: TObject; var Key: Word; Shift: TShiftState);
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  FSelectPessoa: TFSelectPessoa;
+
+implementation
+
+{$R *.dfm}
+
+procedure TFSelectPessoa.FormKeyDown(Sender: TObject; var Key: Word;
+  Shift: TShiftState);
+var
+  qry: String;
+begin
+  if (VK_RETURN = Key) and EdPesq.Focused then
+  begin
+    qry := 'SELECT * FROM pessoas WHERE nome LIKE "%' + EdPesq.Text + '%" ORDER BY nome';
+    DM.DoDatabaseQuery(DM.FDQrySQL,qry);
+  end;
+
+end;
+
+end.

@@ -1,0 +1,42 @@
+object FWait: TFWait
+  Left = 0
+  Top = 0
+  BorderStyle = bsNone
+  Caption = 'FWait'
+  ClientHeight = 144
+  ClientWidth = 307
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  OldCreateOrder = False
+  Position = poScreenCenter
+  PixelsPerInch = 96
+  TextHeight = 13
+  object Label1: TLabel
+    Left = 0
+    Top = 0
+    Width = 307
+    Height = 144
+    Align = alClient
+    Alignment = taCenter
+    AutoSize = False
+    Caption = 'Aguarde...'
+    Color = clWhite
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -21
+    Font.Name = 'Cabin Sketch'
+    Font.Style = [fsBold]
+    ParentColor = False
+    ParentFont = False
+    Transparent = False
+    Layout = tlCenter
+    ExplicitLeft = 136
+    ExplicitTop = 64
+    ExplicitWidth = 31
+    ExplicitHeight = 13
+  end
+end

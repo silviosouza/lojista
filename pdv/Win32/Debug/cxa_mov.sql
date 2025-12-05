@@ -1,0 +1,1 @@
+INSERT INTO cxa_mov (cxa_id, mcx_valor, mcx_pago, mcx_historico)  VALUES (2, 180.60, 180.60, "VENDA BALCAO" )

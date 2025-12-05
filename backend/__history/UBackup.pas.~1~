@@ -1,0 +1,39 @@
+unit UBackup;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics,
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, FireDAC.Stan.Def, FireDAC.VCLUI.Wait,
+  FireDAC.Phys.IBWrapper, FireDAC.Stan.Intf, FireDAC.Phys, FireDAC.Phys.IBBase,
+  Vcl.Buttons, Vcl.StdCtrls, Vcl.ExtCtrls;
+
+type
+  TForm2 = class(TForm)
+    LabeledEdit1: TLabeledEdit;
+    SpeedButton1: TSpeedButton;
+    SaveDialog1: TSaveDialog;
+    FDIBBackup1: TFDIBBackup;
+    procedure SpeedButton1Click(Sender: TObject);
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  Form2: TForm2;
+
+implementation
+
+Uses UDm;
+
+{$R *.dfm}
+
+procedure TForm2.SpeedButton1Click(Sender: TObject);
+begin
+  FDIBBackup1.UserName := 'lojista';
+  FDIBBackup1.Backup;
+end;
+
+end.

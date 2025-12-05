@@ -1,0 +1,96 @@
+unit UUsers;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants,
+  System.Classes, Vcl.Graphics, Vcl.Controls, Vcl.Forms, Vcl.Dialogs, UDM, UFab,
+  Data.DB, Vcl.DBCtrls, Vcl.Mask, Vcl.StdCtrls, Vcl.Grids, Vcl.DBGrids,
+  Vcl.ExtCtrls, Vcl.Buttons, Vcl.ComCtrls, ACBrBase, ACBrEnterTab, BCrypt;
+
+type
+  TFUsers = class(TFFab)
+    DBEdit3: TDBEdit;
+    Label3: TLabel;
+    Label4: TLabel;
+    Label5: TLabel;
+    edSenha: TEdit;
+    edConfirme: TEdit;
+    procedure sbPesqClick(Sender: TObject);
+    procedure FormCreate(Sender: TObject);
+    procedure DBEdit4Exit(Sender: TObject);
+    procedure DBNavigator1Click(Sender: TObject; Button: TNavigateBtn);
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  FUsers: TFUsers;
+
+implementation
+
+{$R *.dfm}
+
+procedure TFUsers.DBEdit4Exit(Sender: TObject);
+begin
+  // inherited;
+
+end;
+
+procedure TFUsers.DBNavigator1Click(Sender: TObject; Button: TNavigateBtn);
+begin
+  inherited;
+
+  if (DM.qryUsers.State in [dsEdit, dsInsert])
+    and (edSenha.Modified or edConfirme.Modified ) then
+  begin
+    if (Length(edSenha.Text) = 0) or (Length(edConfirme.Text) = 0) then
+    begin
+      Application.MessageBox('Digite a Senha !', 'Senha', MB_ICONWARNING);
+      edSenha.SetFocus;
+      Exit;
+    end;
+
+    if (edSenha.Text <> edConfirme.Text) then
+    begin
+      Application.MessageBox('Senha inválida !', 'Senha', MB_ICONWARNING);
+      edSenha.SetFocus;
+      Exit;
+    end;
+
+    DM.qryUserspassword.Value := TBCrypt.HashPassword(edSenha.Text);
+
+  end;
+
+  if Button = nbPost then
+  begin
+
+  end;
+
+end;
+
+procedure TFUsers.FormCreate(Sender: TObject);
+begin
+  DBGrid1.DataSource := DM.dsUsers;
+  DBNavigator1.DataSource := DM.dsUsers;
+  DBEdit1.DataSource := DM.dsUsers;
+  DBEdit2.DataSource := DM.dsUsers;
+  DBEdit3.DataSource := DM.dsUsers;
+//  DBEdit4.DataSource := DM.dsUsers;
+end;
+
+procedure TFUsers.sbPesqClick(Sender: TObject);
+begin
+  // inherited;
+  with DM.qryUsers do
+  begin
+    if Active then
+      Refresh
+    else
+      Open;
+  end;
+end;
+
+end.

@@ -1,0 +1,38 @@
+program spig;
+
+uses
+  Vcl.Forms,
+  UMain in 'UMain.pas' {FMain},
+  PassWord in 'PassWord.pas' {PasswordDlg},
+  UDM in 'UDM.pas' {DM: TDataModule},
+  UQtd in 'UQtd.pas' {FQtd},
+  UCart in 'UCart.pas' {FCart},
+  UPrincipal in 'UPrincipal.pas' {FPrincipal},
+  UPessoas in 'UPessoas.pas' {FPessoas},
+  UFPagto in 'UFPagto.pas' {FPagto},
+  UFimVenda in 'UFimVenda.pas' {FFimVenda},
+  UCaixa in 'UCaixa.pas' {FCaixa},
+  UNewCustomer in 'UNewCustomer.pas' {FNewCustomer},
+  UCupom in 'UCupom.pas' {FCupom},
+  UDescontos in 'UDescontos.pas' {FDescontos},
+  Bcrypt in 'Bcrypt.pas',
+  UManCaixa in 'UManCaixa.pas' {FManCaixa},
+  UOrc in 'UOrc.pas' {FOrc},
+  UTrocaDevolCupom in 'UTrocaDevolCupom.pas' {FTrocaDevolCupom};
+
+{$R *.res}
+
+begin
+  Application.Initialize;
+  Application.MainFormOnTaskbar := True;
+  Application.CreateForm(TFPrincipal, FPrincipal);
+  Application.CreateForm(TDM, DM);
+  Application.CreateForm(TPasswordDlg, PasswordDlg);
+  Application.CreateForm(TFTrocaDevolCupom, FTrocaDevolCupom);
+  //  Application.CreateForm(TFManCaixa, FManCaixa);
+//  Application.CreateForm(TFCupons, FCupons);
+  if PasswordDlg.ShowModal = 2 then
+    Application.Terminate;
+
+  Application.Run;
+end.

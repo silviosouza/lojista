@@ -1,0 +1,40 @@
+inherited FCat: TFCat
+  Caption = 'Categorias'
+  PixelsPerInch = 96
+  TextHeight = 16
+  inherited PageControl3: TPageControl
+    inherited ts1: TTabSheet
+      Caption = 'Categorias'
+      ExplicitWidth = 790
+      ExplicitHeight = 598
+      inherited PageControl1: TPageControl
+        inherited tsLista: TTabSheet
+          ExplicitWidth = 678
+          ExplicitHeight = 426
+          inherited Panel1: TPanel
+            ExplicitWidth = 678
+          end
+          inherited DBGrid1: TDBGrid
+            DataSource = DM.dsCat
+          end
+        end
+        inherited tsFicha: TTabSheet
+          ExplicitLeft = 4
+          ExplicitTop = 27
+          ExplicitWidth = 678
+          ExplicitHeight = 426
+          inherited DBEdit1: TDBEdit
+            DataSource = DM.dsCat
+          end
+          inherited DBEdit2: TDBEdit
+            DataSource = DM.dsCat
+          end
+        end
+      end
+      inherited DBNavigator1: TDBNavigator
+        DataSource = DM.dsCat
+        Hints.Strings = ()
+      end
+    end
+  end
+end

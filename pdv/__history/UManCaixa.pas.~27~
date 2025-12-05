@@ -1,0 +1,143 @@
+unit UManCaixa;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants,
+  System.Classes, Vcl.Graphics,
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, UDM, Data.DB, Vcl.StdCtrls,
+  Vcl.WinXPickers, Vcl.ExtCtrls, Vcl.Grids, Vcl.DBGrids, Vcl.ComCtrls,
+  Vcl.DBCtrls, Vcl.Buttons, Vcl.Mask, UComum;
+
+type
+  TFManCaixa = class(TForm)
+    PageControl1: TPageControl;
+    Caixas: TTabSheet;
+    Lancamentos: TTabSheet;
+    Panel1: TPanel;
+    Label1: TLabel;
+    Button1: TButton;
+    DBGrid1: TDBGrid;
+    DatePicker1: TDatePicker;
+    DBGrid2: TDBGrid;
+    Button2: TButton;
+    TabSheet1: TTabSheet;
+    Label2: TLabel;
+    Label3: TLabel;
+    BitBtn1: TBitBtn;
+    RadioGroup1: TRadioGroup;
+    BitBtn2: TBitBtn;
+    EdHist: TEdit;
+    EdVal: TEdit;
+    procedure Button1Click(Sender: TObject);
+    procedure Button2Click(Sender: TObject);
+    procedure TabSheet1Show(Sender: TObject);
+    procedure BitBtn1Click(Sender: TObject);
+    procedure BitBtn2Click(Sender: TObject);
+    procedure LancamentosShow(Sender: TObject);
+//    procedure FDQryLancaCaixaAfterOpen(DataSet: TDataSet);
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  FManCaixa: TFManCaixa;
+
+implementation
+
+{$R *.dfm}
+
+procedure TFManCaixa.BitBtn1Click(Sender: TObject);
+begin
+  if (RadioGroup1.ItemIndex = -1) then
+  begin
+    Application.MessageBox('Selecione o tipo de lançamento.', PChar(FManCaixa.Caption), MB_OK);
+    RadioGroup1.SetFocus;
+    Exit;
+  end;
+  if (EdHist.Text = '') then
+  begin
+    Application.MessageBox('Histórico não pode ficar em branco.', PChar(FManCaixa.Caption), MB_OK);
+    EdHist.SetFocus;
+    Exit;
+  end;
+  if (EdVal.Text = '') then
+  begin
+    Application.MessageBox('Valor não pode ficar em branco', PChar(FManCaixa.Caption), MB_OK);
+    EdVal.SetFocus;
+    Exit;
+  end;
+  with DM, FDQryLancaCaixa do
+  begin
+    FieldByName('cxa_id').AsInteger := FDQryCaixaMain.FieldByName('id').AsInteger;
+    FieldByName('mcx_valor').AsFloat := (FieldByName('mcx_valor').AsFloat * Se(RadioGroup1.ItemIndex = 1, -1, 1));
+    FieldByName('mcx_pago').AsInteger := FieldByName('mcx_valor').AsInteger;
+    Post;
+    ApplyUpdates;
+  end;
+end;
+
+procedure TFManCaixa.BitBtn2Click(Sender: TObject);
+begin
+  DM.FDQryLancaCaixa.Cancel;
+end;
+
+procedure TFManCaixa.Button1Click(Sender: TObject);
+begin
+  with DM, FDQryCaixaMain, SQL do
+  begin
+    Close;
+    Clear;
+    Add('SELECT * FROM caixa WHERE createdAt = ' +
+      QuotedStr(FormatDateTime('yyy-mm-dd', DatePicker1.Date)) +
+      ' ORDER BY createdHr DESC');
+    Open;
+
+    Button2.Enabled := (State = dsBrowse);
+
+  end;
+  DM.FDQryLancaCaixa.Open;
+end;
+
+procedure TFManCaixa.Button2Click(Sender: TObject);
+begin
+  if not DM.FDQryCaixaMain.FieldByName('closedAt').IsNull then
+  begin
+    Application.MessageBox('Favor selecionar o Caixa aberto ',
+      'O Caixa está fechado!', MB_ICONWARNING);
+    Caixas.SetFocus;
+    Exit;
+  end;
+
+  TabSheet1.Show;
+  DM.FDQryLancaCaixa.Insert;
+end;
+
+procedure TFManCaixa.LancamentosShow(Sender: TObject);
+begin
+  if not DM.FDQryCaixaMain.Eof then
+  begin
+    with DM, FDQryLancaCaixa, SQL do
+    begin
+      Close;
+      Clear;
+      Add('SELECT * FROM cxa_mov WHERE cxa_id = '
+      + IntToStr(FDQryCaixaMain.FieldValues['id'])
+//      + ' ORDER BY createdAt DESC'
+        );
+      Open;
+    end;
+  end;
+
+end;
+
+procedure TFManCaixa.TabSheet1Show(Sender: TObject);
+begin
+//  if DM.FDQryCaixaMain.FieldByName('closedAt').IsNull then
+//    TabSheet1.
+  DBEdit1.SetFocus;
+end;
+
+end.

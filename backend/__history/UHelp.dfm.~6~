@@ -1,0 +1,53 @@
+object FHelp: TFHelp
+  Left = 0
+  Top = 0
+  BorderStyle = bsNone
+  Caption = 'FHelp'
+  ClientHeight = 240
+  ClientWidth = 463
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  KeyPreview = True
+  OldCreateOrder = False
+  Position = poDesktopCenter
+  OnKeyDown = FormKeyDown
+  PixelsPerInch = 96
+  TextHeight = 13
+  object Label1: TLabel
+    Left = 0
+    Top = 0
+    Width = 463
+    Height = 16
+    Align = alTop
+    Alignment = taCenter
+    Caption = 'Ajuda'
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clTeal
+    Font.Height = -13
+    Font.Name = 'Ubuntu Mono'
+    Font.Style = [fsBold]
+    ParentFont = False
+    Layout = tlCenter
+    ExplicitWidth = 35
+  end
+  object Memo1: TMemo
+    Left = 8
+    Top = 22
+    Width = 447
+    Height = 210
+    BorderStyle = bsNone
+    Color = clInfoBk
+    Font.Charset = ANSI_CHARSET
+    Font.Color = clNavy
+    Font.Height = -16
+    Font.Name = 'Ubuntu Mono'
+    Font.Style = []
+    ParentFont = False
+    ReadOnly = True
+    TabOrder = 0
+  end
+end

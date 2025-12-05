@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2024/04/23 15:44:23.000.290,=D:\Users\silvio\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2024/10/08 16:16:09.000.557,C:\Users\silvio\OneDrive\Documentos\Embarcadero\Studio\Projects\Project1.dproj=D:\Users\silvio\MEGAsync\Sistemas\ImportaXML\MonitorXML.dproj</Transaction>
+    <Transaction>2024/10/08 17:39:58.000.360,=D:\Users\silvio\MEGAsync\Sistemas\ImportaXML\Unit1.pas</Transaction>
+    <Transaction>2024/10/08 17:41:03.000.036,D:\Users\silvio\MEGAsync\Sistemas\ImportaXML\Unit1.dfm=D:\Users\silvio\MEGAsync\Sistemas\ImportaXML\UDataModule.dfm</Transaction>
+    <Transaction>2024/10/08 17:41:03.000.036,D:\Users\silvio\MEGAsync\Sistemas\ImportaXML\Unit1.pas=D:\Users\silvio\MEGAsync\Sistemas\ImportaXML\UDataModule.pas</Transaction>
+  </Transactions>
+</BorlandProject>

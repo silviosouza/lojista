@@ -1,0 +1,42 @@
+unit UBackup;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics,
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, FireDAC.Stan.Def, FireDAC.VCLUI.Wait,
+  FireDAC.Phys.IBWrapper, FireDAC.Stan.Intf, FireDAC.Phys, FireDAC.Phys.IBBase,
+  Vcl.Buttons, Vcl.StdCtrls, Vcl.ExtCtrls, FireDAC.Phys.MySQLDef,
+  FireDAC.Phys.MySQL;
+
+type
+  TFBackup = class(TForm)
+    LabeledEdit1: TLabeledEdit;
+    SpeedButton1: TSpeedButton;
+    SaveDialog1: TSaveDialog;
+    FDIBBackup1: TFDIBBackup;
+    FDPhysMySQLDriverLink1: TFDPhysMySQLDriverLink;
+    procedure SpeedButton1Click(Sender: TObject);
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  FBackup: TFBackup;
+
+implementation
+
+Uses UDm;
+
+{$R *.dfm}
+
+procedure TFBackup.SpeedButton1Click(Sender: TObject);
+begin
+  FDIBBackup1.UserName := 'lojista';
+  FDIBBackup1.d FDPhysMySQLDriverLink1
+  FDIBBackup1.Backup;
+end;
+
+end.

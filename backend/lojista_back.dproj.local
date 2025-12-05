@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2024/04/23 15:44:23.000.290,=D:\Users\silvio\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/02/25 18:47:51.000.108,=C:\Users\silvio\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2025/02/25 18:49:16.000.668,C:\Users\silvio\OneDrive\Documentos\Embarcadero\Studio\Projects\lojista_back.dproj=C:\Users\silvio\OneDrive\Documentos\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>2025/02/25 18:56:55.000.428,D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\UMain.dfm=C:\Users\silvio\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit2.dfm</Transaction>
+    <Transaction>2025/02/25 18:56:55.000.428,D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\UMain.pas=C:\Users\silvio\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2025/02/25 18:57:18.000.641,D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\lojista_back.dproj=C:\Users\silvio\OneDrive\Documentos\Embarcadero\Studio\Projects\lojista_back.dproj</Transaction>
+    <Transaction>2025/02/25 21:26:59.000.658,=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit3.pas</Transaction>
+    <Transaction>2025/02/25 21:45:47.000.333,D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit3.dfm=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\UFab.dfm</Transaction>
+    <Transaction>2025/02/25 21:45:47.000.333,D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit3.pas=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\UFab.pas</Transaction>
+    <Transaction>2025/02/25 21:49:56.000.857,=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit1.pas</Transaction>
+    <Transaction>2025/02/25 21:53:59.000.099,=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit1.pas</Transaction>
+    <Transaction>2025/02/25 21:55:54.000.844,=D:\Users\silvio\MEGAsync\Sistemas\Spig\pdv\UDM.pas</Transaction>
+    <Transaction>2025/02/25 22:07:17.000.996,=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit2.pas</Transaction>
+    <Transaction>2025/02/25 22:07:41.000.954,=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit1.pas</Transaction>
+    <Transaction>2025/02/25 22:12:38.000.464,=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit2.pas</Transaction>
+    <Transaction>2025/02/25 22:14:03.000.638,D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit2.pas=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\UPro.pas</Transaction>
+    <Transaction>2025/02/25 22:14:03.000.638,D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit2.dfm=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\UPro.dfm</Transaction>
+    <Transaction>2025/02/25 22:14:14.000.192,D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit1.pas=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\UCat.pas</Transaction>
+    <Transaction>2025/02/25 22:14:14.000.192,D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit1.dfm=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\UCat.dfm</Transaction>
+    <Transaction>2025/02/25 22:19:12.000.500,D:\Users\silvio\MEGAsync\Sistemas\Spig\pdv\UDM.pas=</Transaction>
+    <Transaction>2025/02/25 22:21:26.000.814,=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\UDM.pas</Transaction>
+    <Transaction>2025/02/27 21:29:29.000.531,=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit1.pas</Transaction>
+    <Transaction>2025/02/27 21:33:51.000.795,D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit1.pas=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\UPes.pas</Transaction>
+    <Transaction>2025/02/27 21:33:51.000.795,D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit1.dfm=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\UPes.dfm</Transaction>
+    <Transaction>2025/02/27 22:05:18.000.501,=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit1.pas</Transaction>
+    <Transaction>2025/02/27 22:11:08.000.360,D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit1.dfm=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\UFPagto.dfm</Transaction>
+    <Transaction>2025/02/27 22:11:08.000.360,D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit1.pas=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\UFPagto.pas</Transaction>
+    <Transaction>2025/02/27 22:21:58.000.183,=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit1.pas</Transaction>
+    <Transaction>2025/02/27 22:26:41.000.955,D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit1.pas=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\UNat.pas</Transaction>
+    <Transaction>2025/02/27 22:26:41.000.955,D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit1.dfm=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\UNat.dfm</Transaction>
+    <Transaction>2025/03/07 22:14:47.000.817,=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit1.pas</Transaction>
+    <Transaction>2025/03/07 22:35:50.000.453,D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\UUsers.pas=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit1.pas</Transaction>
+    <Transaction>2025/03/07 22:35:50.000.453,D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\UUsers.dfm=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit1.dfm</Transaction>
+    <Transaction>2025/03/11 14:49:20.000.532,=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit1.pas</Transaction>
+    <Transaction>2025/03/11 16:18:20.000.552,D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\UEnt.dfm=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit1.dfm</Transaction>
+    <Transaction>2025/03/11 16:18:20.000.552,D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\UEnt.pas=D:\Users\silvio\MEGAsync\Sistemas\Spig\backend\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>

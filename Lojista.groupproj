@@ -1,0 +1,60 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{899C1A41-A8F9-48EE-BE2E-A0FD1B6FDB95}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="pdv\pdv.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="backend\retaguarda.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="ImportaXML\MonitorXML.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="pdv">
+        <MSBuild Projects="pdv\pdv.dproj"/>
+    </Target>
+    <Target Name="pdv:Clean">
+        <MSBuild Projects="pdv\pdv.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="pdv:Make">
+        <MSBuild Projects="pdv\pdv.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="retaguarda">
+        <MSBuild Projects="backend\retaguarda.dproj"/>
+    </Target>
+    <Target Name="retaguarda:Clean">
+        <MSBuild Projects="backend\retaguarda.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="retaguarda:Make">
+        <MSBuild Projects="backend\retaguarda.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="MonitorXML">
+        <MSBuild Projects="ImportaXML\MonitorXML.dproj"/>
+    </Target>
+    <Target Name="MonitorXML:Clean">
+        <MSBuild Projects="ImportaXML\MonitorXML.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="MonitorXML:Make">
+        <MSBuild Projects="ImportaXML\MonitorXML.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="pdv;retaguarda;MonitorXML"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="pdv:Clean;retaguarda:Clean;MonitorXML:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="pdv:Make;retaguarda:Make;MonitorXML:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>

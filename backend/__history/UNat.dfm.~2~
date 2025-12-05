@@ -1,0 +1,48 @@
+inherited FNat: TFNat
+  Caption = 'Nat. Opera'#231#227'o'
+  ExplicitLeft = 2
+  PixelsPerInch = 96
+  TextHeight = 16
+  inherited PageControl3: TPageControl
+    ExplicitWidth = 764
+    ExplicitHeight = 418
+    inherited ts1: TTabSheet
+      Caption = 'Nat. Opera'#231#227'o'
+      ExplicitWidth = 756
+      ExplicitHeight = 389
+      inherited PageControl1: TPageControl
+        ExplicitWidth = 756
+        ExplicitHeight = 323
+        inherited tsLista: TTabSheet
+          OnShow = tsListaShow
+          ExplicitWidth = 748
+          ExplicitHeight = 292
+          inherited Panel1: TPanel
+            ExplicitWidth = 748
+          end
+          inherited DBGrid1: TDBGrid
+            DataSource = DM.dsOpe
+          end
+        end
+        inherited tsFicha: TTabSheet
+          ExplicitWidth = 748
+          ExplicitHeight = 292
+          inherited DBEdit1: TDBEdit
+            DataSource = DM.dsOpe
+          end
+          inherited DBEdit2: TDBEdit
+            DataSource = DM.dsOpe
+          end
+        end
+      end
+      inherited Panel2: TPanel
+        ExplicitTop = 323
+        ExplicitWidth = 756
+        inherited DBNavigator1: TDBNavigator
+          DataSource = DM.dsOpe
+          Hints.Strings = ()
+        end
+      end
+    end
+  end
+end

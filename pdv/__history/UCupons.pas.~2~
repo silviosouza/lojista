@@ -1,0 +1,59 @@
+unit UCupons;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics,
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, Data.DB, Vcl.Grids, Vcl.DBGrids,
+  Vcl.ComCtrls, Vcl.StdCtrls, Vcl.ExtCtrls;
+
+type
+  TFCupons = class(TForm)
+    PageControl1: TPageControl;
+    TabSheet1: TTabSheet;
+    TabSheet2: TTabSheet;
+    Itens: TTabSheet;
+    Panel1: TPanel;
+    DBGrid1: TDBGrid;
+    lePesq: TLabeledEdit;
+    btnPesq: TButton;
+    procedure btnPesqClick(Sender: TObject);
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  FCupons: TFCupons;
+
+implementation
+
+{$R *.dfm}
+
+uses UDM;
+
+procedure TFCupons.btnPesqClick(Sender: TObject);
+begin
+  with DM, FDQryCupons, SQL do
+  begin
+    Close;
+    Clear;
+    Add('SELECT * FROM carrinho WHERE 1=1 ' + lePesq.Text );
+
+    if lePesq.Text = '' then
+      Add(' ORDER BY createdAt DESC');
+
+    if Length(lePesq.Text) > 0 then
+    begin
+      if CharInSet(lePesq.text[1], ['0'..'9']) then
+        Add(' AND id = ' + lePesq.Text);
+//      if CharInSet(lePesq.text[1], ['a'..'z', 'A'..'Z']) then
+//        Add(' AND  = ' + lePesq.Text);
+    end;
+    Open;
+    DBGrid1.SetFocus;
+  end;
+end;
+
+end.
